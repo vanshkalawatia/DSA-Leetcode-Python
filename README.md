@@ -61,4 +61,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/vanshkalawatia/DSA-Leetcode-Python/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/vanshkalawatia/DSA-Leetcode-Python/tree/master/0009-palindrome-number) |
+| [0509-fibonacci-number](https://github.com/vanshkalawatia/DSA-Leetcode-Python/tree/main/0509-fibonacci-number/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/vanshkalawatia/DSA-Leetcode-Python/tree/main/0509-fibonacci-number/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/vanshkalawatia/DSA-Leetcode-Python/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/vanshkalawatia/DSA-Leetcode-Python/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
